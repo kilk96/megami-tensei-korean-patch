@@ -26,6 +26,8 @@ MSX 일본판 《디지털 데블 이야기 여신전생》(デジタル・デ�
 
 ![오프닝 컷신의 한글 자막 화면](screenshots/01-cutscene.png)
 
+![마계를 건너는 컷신의 한글 자막 화면](screenshots/05-cutscene-cave.png)
+
 ![이자나미와의 한글 대사 화면](screenshots/02-izanami.png)
 
 ![원본을 유지한 파일 메뉴 화면](screenshots/03-menu.png)
